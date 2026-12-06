@@ -1,0 +1,231 @@
+{
+  "textures": {
+    "gunmetal": "combatgun:item/cg_gunmetal",
+    "steel": "combatgun:item/cg_steel",
+    "chrome": "combatgun:item/cg_chrome",
+    "polymer": "combatgun:item/cg_polymer",
+    "wood": "combatgun:item/cg_wood",
+    "wood_dark": "combatgun:item/cg_wood_dark",
+    "tan": "combatgun:item/cg_tan",
+    "olive": "combatgun:item/cg_olive",
+    "brass": "combatgun:item/cg_brass",
+    "copper": "combatgun:item/cg_copper",
+    "red": "combatgun:item/cg_red",
+    "blade": "combatgun:item/cg_blade",
+    "grip": "combatgun:item/cg_grip",
+    "rail": "combatgun:item/cg_rail",
+    "vent": "combatgun:item/cg_vent",
+    "lens": "combatgun:item/cg_lens",
+    "amber_mag": "combatgun:item/cg_amber_mag",
+    "bench_top": "combatgun:item/cg_bench_top",
+    "particle": "combatgun:item/cg_gunmetal"
+  },
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        2.2,
+        1.0
+      ],
+      "scale": [
+        0.58,
+        0.58,
+        0.58
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        0,
+        25,
+        0
+      ],
+      "translation": [
+        0,
+        2.6,
+        0.5
+      ],
+      "scale": [
+        0.62,
+        0.62,
+        0.62
+      ]
+    },
+    "gui": {
+      "rotation": [
+        28,
+        225,
+        0
+      ],
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.92,
+        0.92,
+        0.92
+      ]
+    },
+    "ground": {
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        2.5,
+        0
+      ],
+      "scale": [
+        0.45,
+        0.45,
+        0.45
+      ]
+    }
+  },
+  "elements": [
+    {
+      "from": [
+        6.4,
+        9.4,
+        4.8
+      ],
+      "to": [
+        9.6,
+        11.2,
+        11.2
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            3.2,
+            1.8
+          ],
+          "texture": "#rail"
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            3.2,
+            1.8
+          ],
+          "texture": "#rail"
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            6.4,
+            1.8
+          ],
+          "texture": "#rail"
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            6.4,
+            1.8
+          ],
+          "texture": "#rail"
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            3.2,
+            6.4
+          ],
+          "texture": "#rail"
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            3.2,
+            6.4
+          ],
+          "texture": "#rail"
+        }
+      }
+    },
+    {
+      "from": [
+        6.8,
+        2.2,
+        6.4
+      ],
+      "to": [
+        9.2,
+        9.4,
+        9.6
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            2.4,
+            7.2
+          ],
+          "texture": "#grip"
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            2.4,
+            7.2
+          ],
+          "texture": "#grip"
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            3.2,
+            7.2
+          ],
+          "texture": "#grip"
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            3.2,
+            7.2
+          ],
+          "texture": "#grip"
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            2.4,
+            3.2
+          ],
+          "texture": "#grip"
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            2.4,
+            3.2
+          ],
+          "texture": "#grip"
+        }
+      }
+    }
+  ]
+}

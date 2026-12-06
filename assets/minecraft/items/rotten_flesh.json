@@ -1,0 +1,27 @@
+{
+  "model": {
+    "type": "minecraft:range_dispatch",
+    "property": "minecraft:custom_model_data",
+    "index": 0,
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/rotten_flesh"
+    },
+    "entries": [
+      {
+        "threshold": 13207.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "zombieapoc:item/zombie_camo"
+        }
+      },
+      {
+        "threshold": 13208.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/rotten_flesh"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "model": {
+    "type": "minecraft:range_dispatch",
+    "property": "minecraft:custom_model_data",
+    "index": 0,
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/comparator"
+    },
+    "entries": [
+      {
+        "threshold": 62185.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/comp_gold_circuit"
+        }
+      },
+      {
+        "threshold": 62186.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/comparator"
+        }
+      }
+    ]
+  }
+}

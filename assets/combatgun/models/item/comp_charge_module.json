@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "combatgun:item/cg_comp_charge_module"
+  }
+}

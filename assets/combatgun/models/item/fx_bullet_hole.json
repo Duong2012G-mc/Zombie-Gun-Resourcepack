@@ -1,0 +1,40 @@
+{
+  "textures": {
+    "hole": "combatgun:item/cg_fx_bullethole",
+    "particle": "combatgun:item/cg_fx_bullethole"
+  },
+  "elements": [
+    {
+      "from": [
+        1,
+        1,
+        7.95
+      ],
+      "to": [
+        15,
+        15,
+        8.05
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#hole"
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#hole"
+        }
+      }
+    }
+  ]
+}

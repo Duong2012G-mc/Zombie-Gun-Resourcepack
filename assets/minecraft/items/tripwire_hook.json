@@ -1,0 +1,69 @@
+{
+  "model": {
+    "type": "minecraft:range_dispatch",
+    "property": "minecraft:custom_model_data",
+    "index": 0,
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/tripwire_hook"
+    },
+    "entries": [
+      {
+        "threshold": 60044.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/comp_spring"
+        }
+      },
+      {
+        "threshold": 60045.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/tripwire_hook"
+        }
+      },
+      {
+        "threshold": 60725.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/comp_recoil_pad"
+        }
+      },
+      {
+        "threshold": 60726.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/tripwire_hook"
+        }
+      },
+      {
+        "threshold": 61001.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/comp_recoil_spring"
+        }
+      },
+      {
+        "threshold": 61002.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/tripwire_hook"
+        }
+      },
+      {
+        "threshold": 62117.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/comp_energy_coil"
+        }
+      },
+      {
+        "threshold": 62118.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/tripwire_hook"
+        }
+      }
+    ]
+  }
+}

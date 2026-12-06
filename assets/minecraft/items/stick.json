@@ -1,0 +1,83 @@
+{
+  "model": {
+    "type": "minecraft:range_dispatch",
+    "property": "minecraft:custom_model_data",
+    "index": 0,
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/stick"
+    },
+    "entries": [
+      {
+        "threshold": 60547.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/comp_wood_stock"
+        }
+      },
+      {
+        "threshold": 60548.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/stick"
+        }
+      },
+      {
+        "threshold": 60743.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/comp_reinforced_stock"
+        }
+      },
+      {
+        "threshold": 60744.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/stick"
+        }
+      },
+      {
+        "threshold": 61271.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/comp_folding_stock"
+        }
+      },
+      {
+        "threshold": 61272.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/stick"
+        }
+      },
+      {
+        "threshold": 62233.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/comp_tactical_stock"
+        }
+      },
+      {
+        "threshold": 62234.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/stick"
+        }
+      },
+      {
+        "threshold": 62935.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/comp_hardwood"
+        }
+      },
+      {
+        "threshold": 62936.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/stick"
+        }
+      }
+    ]
+  }
+}

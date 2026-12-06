@@ -1,0 +1,69 @@
+{
+  "model": {
+    "type": "minecraft:range_dispatch",
+    "property": "minecraft:custom_model_data",
+    "index": 0,
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/leather"
+    },
+    "entries": [
+      {
+        "threshold": 60590.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/comp_grip_tape"
+        }
+      },
+      {
+        "threshold": 60591.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/leather"
+        }
+      },
+      {
+        "threshold": 61314.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/comp_polymer_grip"
+        }
+      },
+      {
+        "threshold": 61315.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/leather"
+        }
+      },
+      {
+        "threshold": 61876.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/comp_grip_handle"
+        }
+      },
+      {
+        "threshold": 61877.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/leather"
+        }
+      },
+      {
+        "threshold": 63329.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/comp_leather_strip"
+        }
+      },
+      {
+        "threshold": 63330.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/leather"
+        }
+      }
+    ]
+  }
+}

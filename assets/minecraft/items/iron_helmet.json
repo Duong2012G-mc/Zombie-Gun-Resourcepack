@@ -1,0 +1,26 @@
+{
+  "model": {
+    "type": "minecraft:range_dispatch",
+    "property": "minecraft:custom_model_data",
+    "entries": [
+      {
+        "threshold": 7101,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/swat_helmet"
+        }
+      },
+      {
+        "threshold": 8101,
+        "model": {
+          "type": "minecraft:model",
+          "model": "zombieapoc:item/riot_helmet"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/iron_helmet"
+    }
+  }
+}

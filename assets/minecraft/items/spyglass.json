@@ -1,0 +1,209 @@
+{
+  "model": {
+    "type": "minecraft:range_dispatch",
+    "property": "minecraft:custom_model_data",
+    "index": 0,
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/spyglass"
+    },
+    "entries": [
+      {
+        "threshold": 21003.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/aug"
+        }
+      },
+      {
+        "threshold": 21004.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/spyglass"
+        }
+      },
+      {
+        "threshold": 21005.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/g36"
+        }
+      },
+      {
+        "threshold": 21006.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/spyglass"
+        }
+      },
+      {
+        "threshold": 21012.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/xm8"
+        }
+      },
+      {
+        "threshold": 21013.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/spyglass"
+        }
+      },
+      {
+        "threshold": 21046.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/m107"
+        }
+      },
+      {
+        "threshold": 21047.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/spyglass"
+        }
+      },
+      {
+        "threshold": 22010.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/vss"
+        }
+      },
+      {
+        "threshold": 22011.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/spyglass"
+        }
+      },
+      {
+        "threshold": 23001.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/awm"
+        }
+      },
+      {
+        "threshold": 23002.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/kar98k"
+        }
+      },
+      {
+        "threshold": 23003.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/m24"
+        }
+      },
+      {
+        "threshold": 23004.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/m82b"
+        }
+      },
+      {
+        "threshold": 23005.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/vsk94"
+        }
+      },
+      {
+        "threshold": 23006.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/spyglass"
+        }
+      },
+      {
+        "threshold": 60154.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/comp_built_in_scope"
+        }
+      },
+      {
+        "threshold": 60155.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/spyglass"
+        }
+      },
+      {
+        "threshold": 60274.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/comp_precision_scope"
+        }
+      },
+      {
+        "threshold": 60275.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/spyglass"
+        }
+      },
+      {
+        "threshold": 60422.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/comp_smart_sight"
+        }
+      },
+      {
+        "threshold": 60423.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/spyglass"
+        }
+      },
+      {
+        "threshold": 61225.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/comp_reflex_sight"
+        }
+      },
+      {
+        "threshold": 61226.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/spyglass"
+        }
+      },
+      {
+        "threshold": 62824.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/comp_scope_lens"
+        }
+      },
+      {
+        "threshold": 62825.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/spyglass"
+        }
+      },
+      {
+        "threshold": 63211.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/comp_mini_scope"
+        }
+      },
+      {
+        "threshold": 63212.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/spyglass"
+        }
+      }
+    ]
+  }
+}

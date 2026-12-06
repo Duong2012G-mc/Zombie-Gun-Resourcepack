@@ -1,0 +1,328 @@
+{
+  "model": {
+    "type": "minecraft:range_dispatch",
+    "property": "minecraft:custom_model_data",
+    "index": 0,
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/paper"
+    },
+    "entries": [
+      {
+        "threshold": 9501.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/fx_muzzle_flash"
+        }
+      },
+      {
+        "threshold": 9502.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/fx_shell_casing"
+        }
+      },
+      {
+        "threshold": 9503.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/fx_bullet_hole"
+        }
+      },
+      {
+        "threshold": 9504.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/fx_empty_mag"
+        }
+      },
+      {
+        "threshold": 9505.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/paper"
+        }
+      },
+      {
+        "threshold": 13001.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "zombieapoc:item/antivirus"
+        }
+      },
+      {
+        "threshold": 13002.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "zombieapoc:item/radio"
+        }
+      },
+      {
+        "threshold": 13003.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/paper"
+        }
+      },
+      {
+        "threshold": 13009.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "zombieapoc:item/bandage"
+        }
+      },
+      {
+        "threshold": 13010.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/paper"
+        }
+      },
+      {
+        "threshold": 60313.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/comp_tungsten_core"
+        }
+      },
+      {
+        "threshold": 60314.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/paper"
+        }
+      },
+      {
+        "threshold": 60821.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/comp_handguard"
+        }
+      },
+      {
+        "threshold": 60822.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/paper"
+        }
+      },
+      {
+        "threshold": 60913.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/comp_revolver_cylinder"
+        }
+      },
+      {
+        "threshold": 60914.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/paper"
+        }
+      },
+      {
+        "threshold": 61241.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/comp_carbon_fiber"
+        }
+      },
+      {
+        "threshold": 61242.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/paper"
+        }
+      },
+      {
+        "threshold": 61500.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/comp_steel_scrap"
+        }
+      },
+      {
+        "threshold": 61501.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/paper"
+        }
+      },
+      {
+        "threshold": 61514.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/comp_top_feed_magazine"
+        }
+      },
+      {
+        "threshold": 61515.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/paper"
+        }
+      },
+      {
+        "threshold": 61933.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/comp_polymer"
+        }
+      },
+      {
+        "threshold": 61934.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/paper"
+        }
+      },
+      {
+        "threshold": 62006.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/comp_screw_set"
+        }
+      },
+      {
+        "threshold": 62007.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/comp_suppressor"
+        }
+      },
+      {
+        "threshold": 62008.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/paper"
+        }
+      },
+      {
+        "threshold": 62164.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/comp_tactical_slide"
+        }
+      },
+      {
+        "threshold": 62165.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/paper"
+        }
+      },
+      {
+        "threshold": 62316.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/comp_drum_magazine"
+        }
+      },
+      {
+        "threshold": 62317.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/paper"
+        }
+      },
+      {
+        "threshold": 62600.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/comp_pistol_slide"
+        }
+      },
+      {
+        "threshold": 62601.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/paper"
+        }
+      },
+      {
+        "threshold": 62614.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/comp_shotgun_shell"
+        }
+      },
+      {
+        "threshold": 62615.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/paper"
+        }
+      },
+      {
+        "threshold": 62654.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/comp_helical_magazine"
+        }
+      },
+      {
+        "threshold": 62655.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/paper"
+        }
+      },
+      {
+        "threshold": 62865.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/comp_reinforced_tube"
+        }
+      },
+      {
+        "threshold": 62866.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/paper"
+        }
+      },
+      {
+        "threshold": 63613.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/comp_grindstone_fragment"
+        }
+      },
+      {
+        "threshold": 63614.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/paper"
+        }
+      },
+      {
+        "threshold": 63683.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/comp_integrated_suppressor"
+        }
+      },
+      {
+        "threshold": 63684.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/paper"
+        }
+      },
+      {
+        "threshold": 72336.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/crafting_station"
+        }
+      },
+      {
+        "threshold": 72337.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/paper"
+        }
+      }
+    ]
+  }
+}

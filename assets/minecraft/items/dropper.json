@@ -1,0 +1,167 @@
+{
+  "model": {
+    "type": "minecraft:range_dispatch",
+    "property": "minecraft:custom_model_data",
+    "index": 0,
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:block/dropper"
+    },
+    "entries": [
+      {
+        "threshold": 60339.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/comp_elite_shotgun_receiver"
+        }
+      },
+      {
+        "threshold": 60340.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:block/dropper"
+        }
+      },
+      {
+        "threshold": 60345.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/comp_marksman_receiver"
+        }
+      },
+      {
+        "threshold": 60346.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:block/dropper"
+        }
+      },
+      {
+        "threshold": 60350.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/comp_sniper_receiver"
+        }
+      },
+      {
+        "threshold": 60351.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:block/dropper"
+        }
+      },
+      {
+        "threshold": 60448.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/comp_smg_receiver"
+        }
+      },
+      {
+        "threshold": 60449.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:block/dropper"
+        }
+      },
+      {
+        "threshold": 60785.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/comp_elite_rifle_receiver"
+        }
+      },
+      {
+        "threshold": 60786.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:block/dropper"
+        }
+      },
+      {
+        "threshold": 60845.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/comp_anti_materiel_receiver"
+        }
+      },
+      {
+        "threshold": 60846.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:block/dropper"
+        }
+      },
+      {
+        "threshold": 61455.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/comp_precision_receiver"
+        }
+      },
+      {
+        "threshold": 61456.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:block/dropper"
+        }
+      },
+      {
+        "threshold": 61701.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/comp_rifle_receiver"
+        }
+      },
+      {
+        "threshold": 61702.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:block/dropper"
+        }
+      },
+      {
+        "threshold": 62599.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/comp_shotgun_receiver"
+        }
+      },
+      {
+        "threshold": 62600.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:block/dropper"
+        }
+      },
+      {
+        "threshold": 62774.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/comp_pistol_receiver"
+        }
+      },
+      {
+        "threshold": 62775.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:block/dropper"
+        }
+      },
+      {
+        "threshold": 63626.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/comp_revolver_receiver"
+        }
+      },
+      {
+        "threshold": 63627.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:block/dropper"
+        }
+      }
+    ]
+  }
+}

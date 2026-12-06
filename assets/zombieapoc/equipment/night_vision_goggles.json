@@ -1,0 +1,9 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "zombieapoc:night_vision_goggles"
+      }
+    ]
+  }
+}

@@ -1,0 +1,216 @@
+{
+  "model": {
+    "type": "minecraft:range_dispatch",
+    "property": "minecraft:custom_model_data",
+    "index": 0,
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/stone_hoe"
+    },
+    "entries": [
+      {
+        "threshold": 24001.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/m1014"
+        }
+      },
+      {
+        "threshold": 24002.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/m1887"
+        }
+      },
+      {
+        "threshold": 24003.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/m590"
+        }
+      },
+      {
+        "threshold": 24004.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/mag7"
+        }
+      },
+      {
+        "threshold": 24005.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/spas12"
+        }
+      },
+      {
+        "threshold": 24006.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/trogon"
+        }
+      },
+      {
+        "threshold": 24007.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/stone_hoe"
+        }
+      },
+      {
+        "threshold": 34001.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/m1014_ads"
+        }
+      },
+      {
+        "threshold": 34002.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/m1887_ads"
+        }
+      },
+      {
+        "threshold": 34003.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/m590_ads"
+        }
+      },
+      {
+        "threshold": 34004.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/mag7_ads"
+        }
+      },
+      {
+        "threshold": 34005.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/spas12_ads"
+        }
+      },
+      {
+        "threshold": 34006.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/trogon_ads"
+        }
+      },
+      {
+        "threshold": 34007.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/stone_hoe"
+        }
+      },
+      {
+        "threshold": 44001.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/m1014_reload1"
+        }
+      },
+      {
+        "threshold": 44002.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/m1887_reload1"
+        }
+      },
+      {
+        "threshold": 44003.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/m590_reload1"
+        }
+      },
+      {
+        "threshold": 44004.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/mag7_reload1"
+        }
+      },
+      {
+        "threshold": 44005.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/spas12_reload1"
+        }
+      },
+      {
+        "threshold": 44006.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/trogon_reload1"
+        }
+      },
+      {
+        "threshold": 44007.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/stone_hoe"
+        }
+      },
+      {
+        "threshold": 49001.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/m1014_reload2"
+        }
+      },
+      {
+        "threshold": 49002.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/m1887_reload2"
+        }
+      },
+      {
+        "threshold": 49003.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/m590_reload2"
+        }
+      },
+      {
+        "threshold": 49004.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/mag7_reload2"
+        }
+      },
+      {
+        "threshold": 49005.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/spas12_reload2"
+        }
+      },
+      {
+        "threshold": 49006.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/trogon_reload2"
+        }
+      },
+      {
+        "threshold": 49007.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/stone_hoe"
+        }
+      },
+      {
+        "threshold": 99999,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/scope_hidden"
+        }
+      }
+    ]
+  }
+}

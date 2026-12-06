@@ -1,0 +1,153 @@
+{
+  "model": {
+    "type": "minecraft:range_dispatch",
+    "property": "minecraft:custom_model_data",
+    "index": 0,
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/repeater"
+    },
+    "entries": [
+      {
+        "threshold": 60509.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/comp_grenade_conversion_kit"
+        }
+      },
+      {
+        "threshold": 60510.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/repeater"
+        }
+      },
+      {
+        "threshold": 60705.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/comp_pump_mechanism"
+        }
+      },
+      {
+        "threshold": 60706.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/repeater"
+        }
+      },
+      {
+        "threshold": 60780.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/comp_break_action_kit"
+        }
+      },
+      {
+        "threshold": 60781.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/repeater"
+        }
+      },
+      {
+        "threshold": 61014.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/comp_charge_module"
+        }
+      },
+      {
+        "threshold": 61015.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/repeater"
+        }
+      },
+      {
+        "threshold": 61142.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/comp_bolt_action_kit"
+        }
+      },
+      {
+        "threshold": 61143.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/repeater"
+        }
+      },
+      {
+        "threshold": 62509.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/comp_burst_gear"
+        }
+      },
+      {
+        "threshold": 62510.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/repeater"
+        }
+      },
+      {
+        "threshold": 62603.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/comp_triple_burst_module"
+        }
+      },
+      {
+        "threshold": 62604.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/repeater"
+        }
+      },
+      {
+        "threshold": 62742.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/comp_semi_auto_kit"
+        }
+      },
+      {
+        "threshold": 62743.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/repeater"
+        }
+      },
+      {
+        "threshold": 63710.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/comp_dual_wield_kit"
+        }
+      },
+      {
+        "threshold": 63711.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/repeater"
+        }
+      },
+      {
+        "threshold": 63903.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/comp_magazine_feed_kit"
+        }
+      },
+      {
+        "threshold": 63904.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/repeater"
+        }
+      }
+    ]
+  }
+}

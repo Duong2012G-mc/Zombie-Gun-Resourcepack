@@ -1,0 +1,22 @@
+{
+  "providers": [
+    {
+      "type": "bitmap",
+      "file": "combatgun:gui/scope_sniper.png",
+      "ascent": 67,
+      "height": 140,
+      "chars": [
+        "\ue001"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "combatgun:gui/scope_reddot.png",
+      "ascent": 67,
+      "height": 140,
+      "chars": [
+        "\ue002"
+      ]
+    }
+  ]
+}

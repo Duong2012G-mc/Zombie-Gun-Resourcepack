@@ -1,0 +1,27 @@
+{
+  "model": {
+    "type": "minecraft:range_dispatch",
+    "property": "minecraft:custom_model_data",
+    "index": 0,
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/copper_ingot"
+    },
+    "entries": [
+      {
+        "threshold": 60602.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/comp_brass_casing"
+        }
+      },
+      {
+        "threshold": 60603.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/copper_ingot"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "model": {
+    "type": "minecraft:range_dispatch",
+    "property": "minecraft:custom_model_data",
+    "index": 0,
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/leather_helmet",
+      "tints": [
+        {
+          "type": "minecraft:dye",
+          "default": -6265536
+        }
+      ]
+    },
+    "entries": [
+      {
+        "threshold": 7101.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/swat_helmet"
+        }
+      },
+      {
+        "threshold": 7102.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/leather_helmet",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": -6265536
+            }
+          ]
+        }
+      },
+      {
+        "threshold": 7201.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/juggernaut_helmet"
+        }
+      },
+      {
+        "threshold": 7202.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/leather_helmet",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": -6265536
+            }
+          ]
+        }
+      },
+      {
+        "threshold": 8101.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "zombieapoc:item/riot_helmet"
+        }
+      },
+      {
+        "threshold": 8102.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/leather_helmet",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": -6265536
+            }
+          ]
+        }
+      },
+      {
+        "threshold": 8201.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "zombieapoc:item/hazmat_helmet"
+        }
+      },
+      {
+        "threshold": 8202.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/leather_helmet",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": -6265536
+            }
+          ]
+        }
+      },
+      {
+        "threshold": 13206.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "zombieapoc:item/night_vision_goggles"
+        }
+      },
+      {
+        "threshold": 13207.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/leather_helmet",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": -6265536
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

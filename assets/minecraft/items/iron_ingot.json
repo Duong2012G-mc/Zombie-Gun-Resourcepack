@@ -1,0 +1,27 @@
+{
+  "model": {
+    "type": "minecraft:range_dispatch",
+    "property": "minecraft:custom_model_data",
+    "index": 0,
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/iron_ingot"
+    },
+    "entries": [
+      {
+        "threshold": 63858.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/comp_steel_ingot"
+        }
+      },
+      {
+        "threshold": 63859.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/iron_ingot"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "model": {
+    "type": "minecraft:range_dispatch",
+    "property": "minecraft:custom_model_data",
+    "index": 0,
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/splash_potion",
+      "tints": [
+        {
+          "type": "minecraft:potion",
+          "default": -13083194
+        }
+      ]
+    },
+    "entries": [
+      {
+        "threshold": 13201.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "zombieapoc:item/molotov"
+        }
+      },
+      {
+        "threshold": 13202.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/splash_potion",
+          "tints": [
+            {
+              "type": "minecraft:potion",
+              "default": -13083194
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

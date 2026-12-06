@@ -1,0 +1,27 @@
+{
+  "model": {
+    "type": "minecraft:range_dispatch",
+    "property": "minecraft:custom_model_data",
+    "index": 0,
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:block/dispenser"
+    },
+    "entries": [
+      {
+        "threshold": 13010.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "zombieapoc:item/sentry_turret"
+        }
+      },
+      {
+        "threshold": 13011.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:block/dispenser"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "zombieapoc:riot"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "zombieapoc:riot"
+      }
+    ]
+  }
+}

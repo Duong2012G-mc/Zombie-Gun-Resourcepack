@@ -1,0 +1,237 @@
+{
+  "model": {
+    "type": "minecraft:range_dispatch",
+    "property": "minecraft:custom_model_data",
+    "index": 0,
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/iron_bars"
+    },
+    "entries": [
+      {
+        "threshold": 60010.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/comp_long_pistol_barrel"
+        }
+      },
+      {
+        "threshold": 60011.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/iron_bars"
+        }
+      },
+      {
+        "threshold": 60755.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/comp_reinforced_barrel"
+        }
+      },
+      {
+        "threshold": 60756.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/iron_bars"
+        }
+      },
+      {
+        "threshold": 60798.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/comp_sawn_off_dual_barrel"
+        }
+      },
+      {
+        "threshold": 60799.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/iron_bars"
+        }
+      },
+      {
+        "threshold": 60840.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/comp_long_barrel"
+        }
+      },
+      {
+        "threshold": 60841.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/iron_bars"
+        }
+      },
+      {
+        "threshold": 60964.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/comp_anti_materiel_barrel"
+        }
+      },
+      {
+        "threshold": 60965.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/iron_bars"
+        }
+      },
+      {
+        "threshold": 61062.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/comp_precision_barrel"
+        }
+      },
+      {
+        "threshold": 61063.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/iron_bars"
+        }
+      },
+      {
+        "threshold": 61365.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/comp_sniper_barrel"
+        }
+      },
+      {
+        "threshold": 61366.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/iron_bars"
+        }
+      },
+      {
+        "threshold": 61416.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/comp_dual_barrel"
+        }
+      },
+      {
+        "threshold": 61417.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/iron_bars"
+        }
+      },
+      {
+        "threshold": 61534.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/comp_shotgun_barrel"
+        }
+      },
+      {
+        "threshold": 61535.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/iron_bars"
+        }
+      },
+      {
+        "threshold": 62204.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/comp_rifle_barrel"
+        }
+      },
+      {
+        "threshold": 62205.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/iron_bars"
+        }
+      },
+      {
+        "threshold": 62613.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/comp_heavy_pistol_barrel"
+        }
+      },
+      {
+        "threshold": 62614.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/iron_bars"
+        }
+      },
+      {
+        "threshold": 63009.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/comp_compact_barrel"
+        }
+      },
+      {
+        "threshold": 63010.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/iron_bars"
+        }
+      },
+      {
+        "threshold": 63265.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/comp_short_shotgun_barrel"
+        }
+      },
+      {
+        "threshold": 63266.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/iron_bars"
+        }
+      },
+      {
+        "threshold": 63501.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/comp_pistol_barrel"
+        }
+      },
+      {
+        "threshold": 63502.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/iron_bars"
+        }
+      },
+      {
+        "threshold": 63735.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/comp_smg_barrel"
+        }
+      },
+      {
+        "threshold": 63736.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/iron_bars"
+        }
+      },
+      {
+        "threshold": 63860.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/comp_heavy_rifle_barrel"
+        }
+      },
+      {
+        "threshold": 63861.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/iron_bars"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "zombieapoc:body_boss"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "zombieapoc:body_boss"
+      }
+    ]
+  }
+}

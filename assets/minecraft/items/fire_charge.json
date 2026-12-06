@@ -1,0 +1,27 @@
+{
+  "model": {
+    "type": "minecraft:range_dispatch",
+    "property": "minecraft:custom_model_data",
+    "index": 0,
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/fire_charge"
+    },
+    "entries": [
+      {
+        "threshold": 9001.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/frag_grenade"
+        }
+      },
+      {
+        "threshold": 9002.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/fire_charge"
+        }
+      }
+    ]
+  }
+}

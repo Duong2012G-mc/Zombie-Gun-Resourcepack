@@ -1,0 +1,321 @@
+{
+  "model": {
+    "type": "minecraft:range_dispatch",
+    "property": "minecraft:custom_model_data",
+    "index": 0,
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/diamond_hoe"
+    },
+    "entries": [
+      {
+        "threshold": 22001.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/bizon"
+        }
+      },
+      {
+        "threshold": 22002.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/cg15"
+        }
+      },
+      {
+        "threshold": 22003.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/mac10"
+        }
+      },
+      {
+        "threshold": 22004.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/mp40"
+        }
+      },
+      {
+        "threshold": 22005.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/mp5"
+        }
+      },
+      {
+        "threshold": 22006.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/p90"
+        }
+      },
+      {
+        "threshold": 22007.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/thompson"
+        }
+      },
+      {
+        "threshold": 22008.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/ump"
+        }
+      },
+      {
+        "threshold": 22009.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/vector"
+        }
+      },
+      {
+        "threshold": 22010.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/vss"
+        }
+      },
+      {
+        "threshold": 22011.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/diamond_hoe"
+        }
+      },
+      {
+        "threshold": 32001.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/bizon_ads"
+        }
+      },
+      {
+        "threshold": 32002.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/cg15_ads"
+        }
+      },
+      {
+        "threshold": 32003.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/mac10_ads"
+        }
+      },
+      {
+        "threshold": 32004.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/mp40_ads"
+        }
+      },
+      {
+        "threshold": 32005.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/mp5_ads"
+        }
+      },
+      {
+        "threshold": 32006.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/p90_ads"
+        }
+      },
+      {
+        "threshold": 32007.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/thompson_ads"
+        }
+      },
+      {
+        "threshold": 32008.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/ump_ads"
+        }
+      },
+      {
+        "threshold": 32009.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/vector_ads"
+        }
+      },
+      {
+        "threshold": 32010.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/diamond_hoe"
+        }
+      },
+      {
+        "threshold": 42001.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/bizon_reload1"
+        }
+      },
+      {
+        "threshold": 42002.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/cg15_reload1"
+        }
+      },
+      {
+        "threshold": 42003.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/mac10_reload1"
+        }
+      },
+      {
+        "threshold": 42004.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/mp40_reload1"
+        }
+      },
+      {
+        "threshold": 42005.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/mp5_reload1"
+        }
+      },
+      {
+        "threshold": 42006.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/p90_reload1"
+        }
+      },
+      {
+        "threshold": 42007.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/thompson_reload1"
+        }
+      },
+      {
+        "threshold": 42008.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/ump_reload1"
+        }
+      },
+      {
+        "threshold": 42009.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/vector_reload1"
+        }
+      },
+      {
+        "threshold": 42010.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/vss_reload1"
+        }
+      },
+      {
+        "threshold": 42011.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/diamond_hoe"
+        }
+      },
+      {
+        "threshold": 47001.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/bizon_reload2"
+        }
+      },
+      {
+        "threshold": 47002.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/cg15_reload2"
+        }
+      },
+      {
+        "threshold": 47003.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/mac10_reload2"
+        }
+      },
+      {
+        "threshold": 47004.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/mp40_reload2"
+        }
+      },
+      {
+        "threshold": 47005.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/mp5_reload2"
+        }
+      },
+      {
+        "threshold": 47006.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/p90_reload2"
+        }
+      },
+      {
+        "threshold": 47007.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/thompson_reload2"
+        }
+      },
+      {
+        "threshold": 47008.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/ump_reload2"
+        }
+      },
+      {
+        "threshold": 47009.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/vector_reload2"
+        }
+      },
+      {
+        "threshold": 47010.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/vss_reload2"
+        }
+      },
+      {
+        "threshold": 47011.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/diamond_hoe"
+        }
+      },
+      {
+        "threshold": 99999,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/scope_hidden"
+        }
+      }
+    ]
+  }
+}

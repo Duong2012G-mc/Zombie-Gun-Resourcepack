@@ -1,0 +1,62 @@
+{
+  "model": {
+    "type": "minecraft:range_dispatch",
+    "property": "minecraft:custom_model_data",
+    "index": 0,
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/iron_sword"
+    },
+    "entries": [
+      {
+        "threshold": 26001.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/bat"
+        }
+      },
+      {
+        "threshold": 26002.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/katana"
+        }
+      },
+      {
+        "threshold": 26003.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/knife"
+        }
+      },
+      {
+        "threshold": 26004.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/pan"
+        }
+      },
+      {
+        "threshold": 26005.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/parang"
+        }
+      },
+      {
+        "threshold": 26006.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/scythe"
+        }
+      },
+      {
+        "threshold": 26007.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/iron_sword"
+        }
+      }
+    ]
+  }
+}

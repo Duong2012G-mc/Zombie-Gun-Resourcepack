@@ -1,0 +1,76 @@
+{
+  "textures": {
+    "brass": "combatgun:item/cg_brass",
+    "particle": "combatgun:item/cg_brass"
+  },
+  "elements": [
+    {
+      "from": [
+        7.2,
+        7.2,
+        5.8
+      ],
+      "to": [
+        8.8,
+        8.8,
+        10.2
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            4,
+            4
+          ],
+          "texture": "#brass"
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            4,
+            4
+          ],
+          "texture": "#brass"
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            4,
+            4
+          ],
+          "texture": "#brass"
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            4,
+            4
+          ],
+          "texture": "#brass"
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            4,
+            4
+          ],
+          "texture": "#brass"
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            4,
+            4
+          ],
+          "texture": "#brass"
+        }
+      }
+    }
+  ]
+}

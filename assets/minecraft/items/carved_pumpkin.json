@@ -1,0 +1,111 @@
+{
+  "model": {
+    "type": "minecraft:range_dispatch",
+    "property": "minecraft:custom_model_data",
+    "index": 0,
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:block/carved_pumpkin"
+    },
+    "entries": [
+      {
+        "threshold": 13102.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "zombieapoc:item/zombie_tank"
+        }
+      },
+      {
+        "threshold": 13103.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "zombieapoc:item/zombie_fast"
+        }
+      },
+      {
+        "threshold": 13104.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "zombieapoc:item/zombie_charger"
+        }
+      },
+      {
+        "threshold": 13105.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "zombieapoc:item/zombie_miner"
+        }
+      },
+      {
+        "threshold": 13106.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "zombieapoc:item/zombie_spitter"
+        }
+      },
+      {
+        "threshold": 13107.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "zombieapoc:item/zombie_explosive"
+        }
+      },
+      {
+        "threshold": 13108.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "zombieapoc:item/zombie_assassin"
+        }
+      },
+      {
+        "threshold": 13109.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "zombieapoc:item/zombie_frozen"
+        }
+      },
+      {
+        "threshold": 13110.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "zombieapoc:item/zombie_blind"
+        }
+      },
+      {
+        "threshold": 13111.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "zombieapoc:item/zombie_screamer"
+        }
+      },
+      {
+        "threshold": 13112.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "zombieapoc:item/zombie_poison"
+        }
+      },
+      {
+        "threshold": 13113.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:block/carved_pumpkin"
+        }
+      },
+      {
+        "threshold": 13120.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "zombieapoc:item/zombie_boss"
+        }
+      },
+      {
+        "threshold": 13121.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:block/carved_pumpkin"
+        }
+      }
+    ]
+  }
+}

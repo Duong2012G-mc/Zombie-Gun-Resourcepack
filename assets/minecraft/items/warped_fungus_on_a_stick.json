@@ -1,0 +1,1237 @@
+{
+  "model": {
+    "type": "minecraft:range_dispatch",
+    "property": "minecraft:custom_model_data",
+    "entries": [
+      {
+        "threshold": 21001.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/ak47"
+        }
+      },
+      {
+        "threshold": 21002.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/an94"
+        }
+      },
+      {
+        "threshold": 21003.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/aug"
+        }
+      },
+      {
+        "threshold": 21004.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/famas"
+        }
+      },
+      {
+        "threshold": 21005.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/g36"
+        }
+      },
+      {
+        "threshold": 21006.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/groza"
+        }
+      },
+      {
+        "threshold": 21007.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/kingfisher"
+        }
+      },
+      {
+        "threshold": 21008.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/m14"
+        }
+      },
+      {
+        "threshold": 21009.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/m4a1"
+        }
+      },
+      {
+        "threshold": 21010.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/parafal"
+        }
+      },
+      {
+        "threshold": 21011.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/scar"
+        }
+      },
+      {
+        "threshold": 21012.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/xm8"
+        }
+      },
+      {
+        "threshold": 21013.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/iron_hoe"
+        }
+      },
+      {
+        "threshold": 21046.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/m107"
+        }
+      },
+      {
+        "threshold": 21047.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/golden_hoe"
+        }
+      },
+      {
+        "threshold": 22001.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/bizon"
+        }
+      },
+      {
+        "threshold": 22002.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/cg15"
+        }
+      },
+      {
+        "threshold": 22003.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/mac10"
+        }
+      },
+      {
+        "threshold": 22004.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/mp40"
+        }
+      },
+      {
+        "threshold": 22005.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/mp5"
+        }
+      },
+      {
+        "threshold": 22006.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/p90"
+        }
+      },
+      {
+        "threshold": 22007.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/thompson"
+        }
+      },
+      {
+        "threshold": 22008.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/ump"
+        }
+      },
+      {
+        "threshold": 22009.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/vector"
+        }
+      },
+      {
+        "threshold": 22010.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/vss"
+        }
+      },
+      {
+        "threshold": 22011.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/diamond_hoe"
+        }
+      },
+      {
+        "threshold": 23001.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/awm"
+        }
+      },
+      {
+        "threshold": 23002.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/kar98k"
+        }
+      },
+      {
+        "threshold": 23003.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/m24"
+        }
+      },
+      {
+        "threshold": 23004.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/m82b"
+        }
+      },
+      {
+        "threshold": 23005.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/vsk94"
+        }
+      },
+      {
+        "threshold": 23006.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/golden_hoe"
+        }
+      },
+      {
+        "threshold": 24001.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/m1014"
+        }
+      },
+      {
+        "threshold": 24002.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/m1887"
+        }
+      },
+      {
+        "threshold": 24003.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/m590"
+        }
+      },
+      {
+        "threshold": 24004.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/mag7"
+        }
+      },
+      {
+        "threshold": 24005.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/spas12"
+        }
+      },
+      {
+        "threshold": 24006.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/trogon"
+        }
+      },
+      {
+        "threshold": 24007.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/stone_hoe"
+        }
+      },
+      {
+        "threshold": 25001.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/desert_eagle"
+        }
+      },
+      {
+        "threshold": 25002.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/g18"
+        }
+      },
+      {
+        "threshold": 25003.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/m1873"
+        }
+      },
+      {
+        "threshold": 25004.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/m1917"
+        }
+      },
+      {
+        "threshold": 25005.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/m500"
+        }
+      },
+      {
+        "threshold": 25006.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/usp"
+        }
+      },
+      {
+        "threshold": 25007.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/wooden_hoe"
+        }
+      },
+      {
+        "threshold": 31001.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/ak47_ads"
+        }
+      },
+      {
+        "threshold": 31002.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/an94_ads"
+        }
+      },
+      {
+        "threshold": 31003.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/iron_hoe"
+        }
+      },
+      {
+        "threshold": 31004.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/famas_ads"
+        }
+      },
+      {
+        "threshold": 31005.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/iron_hoe"
+        }
+      },
+      {
+        "threshold": 31006.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/groza_ads"
+        }
+      },
+      {
+        "threshold": 31007.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/kingfisher_ads"
+        }
+      },
+      {
+        "threshold": 31008.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/m14_ads"
+        }
+      },
+      {
+        "threshold": 31009.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/m4a1_ads"
+        }
+      },
+      {
+        "threshold": 31010.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/parafal_ads"
+        }
+      },
+      {
+        "threshold": 31011.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/scar_ads"
+        }
+      },
+      {
+        "threshold": 31012.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/iron_hoe"
+        }
+      },
+      {
+        "threshold": 32001.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/bizon_ads"
+        }
+      },
+      {
+        "threshold": 32002.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/cg15_ads"
+        }
+      },
+      {
+        "threshold": 32003.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/mac10_ads"
+        }
+      },
+      {
+        "threshold": 32004.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/mp40_ads"
+        }
+      },
+      {
+        "threshold": 32005.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/mp5_ads"
+        }
+      },
+      {
+        "threshold": 32006.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/p90_ads"
+        }
+      },
+      {
+        "threshold": 32007.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/thompson_ads"
+        }
+      },
+      {
+        "threshold": 32008.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/ump_ads"
+        }
+      },
+      {
+        "threshold": 32009.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/vector_ads"
+        }
+      },
+      {
+        "threshold": 32010.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/diamond_hoe"
+        }
+      },
+      {
+        "threshold": 34001.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/m1014_ads"
+        }
+      },
+      {
+        "threshold": 34002.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/m1887_ads"
+        }
+      },
+      {
+        "threshold": 34003.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/m590_ads"
+        }
+      },
+      {
+        "threshold": 34004.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/mag7_ads"
+        }
+      },
+      {
+        "threshold": 34005.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/spas12_ads"
+        }
+      },
+      {
+        "threshold": 34006.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/trogon_ads"
+        }
+      },
+      {
+        "threshold": 34007.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/stone_hoe"
+        }
+      },
+      {
+        "threshold": 35001.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/desert_eagle_ads"
+        }
+      },
+      {
+        "threshold": 35002.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/g18_ads"
+        }
+      },
+      {
+        "threshold": 35003.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/m1873_ads"
+        }
+      },
+      {
+        "threshold": 35004.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/m1917_ads"
+        }
+      },
+      {
+        "threshold": 35005.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/m500_ads"
+        }
+      },
+      {
+        "threshold": 35006.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/usp_ads"
+        }
+      },
+      {
+        "threshold": 35007.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/wooden_hoe"
+        }
+      },
+      {
+        "threshold": 41001.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/ak47_reload1"
+        }
+      },
+      {
+        "threshold": 41002.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/an94_reload1"
+        }
+      },
+      {
+        "threshold": 41003.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/aug_reload1"
+        }
+      },
+      {
+        "threshold": 41004.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/famas_reload1"
+        }
+      },
+      {
+        "threshold": 41005.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/g36_reload1"
+        }
+      },
+      {
+        "threshold": 41006.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/groza_reload1"
+        }
+      },
+      {
+        "threshold": 41007.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/kingfisher_reload1"
+        }
+      },
+      {
+        "threshold": 41008.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/m14_reload1"
+        }
+      },
+      {
+        "threshold": 41009.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/m4a1_reload1"
+        }
+      },
+      {
+        "threshold": 41010.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/parafal_reload1"
+        }
+      },
+      {
+        "threshold": 41011.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/scar_reload1"
+        }
+      },
+      {
+        "threshold": 41012.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/xm8_reload1"
+        }
+      },
+      {
+        "threshold": 41013.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/iron_hoe"
+        }
+      },
+      {
+        "threshold": 41046.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/m107_reload1"
+        }
+      },
+      {
+        "threshold": 41047.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/golden_hoe"
+        }
+      },
+      {
+        "threshold": 42001.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/bizon_reload1"
+        }
+      },
+      {
+        "threshold": 42002.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/cg15_reload1"
+        }
+      },
+      {
+        "threshold": 42003.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/mac10_reload1"
+        }
+      },
+      {
+        "threshold": 42004.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/mp40_reload1"
+        }
+      },
+      {
+        "threshold": 42005.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/mp5_reload1"
+        }
+      },
+      {
+        "threshold": 42006.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/p90_reload1"
+        }
+      },
+      {
+        "threshold": 42007.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/thompson_reload1"
+        }
+      },
+      {
+        "threshold": 42008.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/ump_reload1"
+        }
+      },
+      {
+        "threshold": 42009.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/vector_reload1"
+        }
+      },
+      {
+        "threshold": 42010.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/vss_reload1"
+        }
+      },
+      {
+        "threshold": 42011.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/diamond_hoe"
+        }
+      },
+      {
+        "threshold": 43001.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/awm_reload1"
+        }
+      },
+      {
+        "threshold": 43002.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/kar98k_reload1"
+        }
+      },
+      {
+        "threshold": 43003.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/m24_reload1"
+        }
+      },
+      {
+        "threshold": 43004.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/m82b_reload1"
+        }
+      },
+      {
+        "threshold": 43005.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/vsk94_reload1"
+        }
+      },
+      {
+        "threshold": 43006.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/golden_hoe"
+        }
+      },
+      {
+        "threshold": 44001.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/m1014_reload1"
+        }
+      },
+      {
+        "threshold": 44002.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/m1887_reload1"
+        }
+      },
+      {
+        "threshold": 44003.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/m590_reload1"
+        }
+      },
+      {
+        "threshold": 44004.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/mag7_reload1"
+        }
+      },
+      {
+        "threshold": 44005.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/spas12_reload1"
+        }
+      },
+      {
+        "threshold": 44006.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/trogon_reload1"
+        }
+      },
+      {
+        "threshold": 44007.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/stone_hoe"
+        }
+      },
+      {
+        "threshold": 45001.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/desert_eagle_reload1"
+        }
+      },
+      {
+        "threshold": 45002.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/g18_reload1"
+        }
+      },
+      {
+        "threshold": 45003.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/m1873_reload1"
+        }
+      },
+      {
+        "threshold": 45004.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/m1917_reload1"
+        }
+      },
+      {
+        "threshold": 45005.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/m500_reload1"
+        }
+      },
+      {
+        "threshold": 45006.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/usp_reload1"
+        }
+      },
+      {
+        "threshold": 45007.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/wooden_hoe"
+        }
+      },
+      {
+        "threshold": 46001.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/ak47_reload2"
+        }
+      },
+      {
+        "threshold": 46002.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/an94_reload2"
+        }
+      },
+      {
+        "threshold": 46003.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/aug_reload2"
+        }
+      },
+      {
+        "threshold": 46004.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/famas_reload2"
+        }
+      },
+      {
+        "threshold": 46005.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/g36_reload2"
+        }
+      },
+      {
+        "threshold": 46006.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/groza_reload2"
+        }
+      },
+      {
+        "threshold": 46007.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/kingfisher_reload2"
+        }
+      },
+      {
+        "threshold": 46008.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/m14_reload2"
+        }
+      },
+      {
+        "threshold": 46009.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/m4a1_reload2"
+        }
+      },
+      {
+        "threshold": 46010.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/parafal_reload2"
+        }
+      },
+      {
+        "threshold": 46011.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/scar_reload2"
+        }
+      },
+      {
+        "threshold": 46012.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/xm8_reload2"
+        }
+      },
+      {
+        "threshold": 46013.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/iron_hoe"
+        }
+      },
+      {
+        "threshold": 46046.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/m107_reload2"
+        }
+      },
+      {
+        "threshold": 46047.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/golden_hoe"
+        }
+      },
+      {
+        "threshold": 47001.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/bizon_reload2"
+        }
+      },
+      {
+        "threshold": 47002.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/cg15_reload2"
+        }
+      },
+      {
+        "threshold": 47003.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/mac10_reload2"
+        }
+      },
+      {
+        "threshold": 47004.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/mp40_reload2"
+        }
+      },
+      {
+        "threshold": 47005.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/mp5_reload2"
+        }
+      },
+      {
+        "threshold": 47006.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/p90_reload2"
+        }
+      },
+      {
+        "threshold": 47007.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/thompson_reload2"
+        }
+      },
+      {
+        "threshold": 47008.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/ump_reload2"
+        }
+      },
+      {
+        "threshold": 47009.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/vector_reload2"
+        }
+      },
+      {
+        "threshold": 47010.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/vss_reload2"
+        }
+      },
+      {
+        "threshold": 47011.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/diamond_hoe"
+        }
+      },
+      {
+        "threshold": 48001.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/awm_reload2"
+        }
+      },
+      {
+        "threshold": 48002.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/kar98k_reload2"
+        }
+      },
+      {
+        "threshold": 48003.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/m24_reload2"
+        }
+      },
+      {
+        "threshold": 48004.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/m82b_reload2"
+        }
+      },
+      {
+        "threshold": 48005.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/vsk94_reload2"
+        }
+      },
+      {
+        "threshold": 48006.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/golden_hoe"
+        }
+      },
+      {
+        "threshold": 49001.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/m1014_reload2"
+        }
+      },
+      {
+        "threshold": 49002.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/m1887_reload2"
+        }
+      },
+      {
+        "threshold": 49003.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/m590_reload2"
+        }
+      },
+      {
+        "threshold": 49004.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/mag7_reload2"
+        }
+      },
+      {
+        "threshold": 49005.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/spas12_reload2"
+        }
+      },
+      {
+        "threshold": 49006.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/trogon_reload2"
+        }
+      },
+      {
+        "threshold": 49007.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/stone_hoe"
+        }
+      },
+      {
+        "threshold": 50001.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/desert_eagle_reload2"
+        }
+      },
+      {
+        "threshold": 50002.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/g18_reload2"
+        }
+      },
+      {
+        "threshold": 50003.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/m1873_reload2"
+        }
+      },
+      {
+        "threshold": 50004.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/m1917_reload2"
+        }
+      },
+      {
+        "threshold": 50005.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/m500_reload2"
+        }
+      },
+      {
+        "threshold": 50006.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/usp_reload2"
+        }
+      },
+      {
+        "threshold": 50007.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/wooden_hoe"
+        }
+      },
+      {
+        "threshold": 99999,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/scope_hidden"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/warped_fungus_on_a_stick"
+    }
+  }
+}

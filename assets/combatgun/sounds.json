@@ -1,0 +1,101 @@
+{
+  "gun.pistol": {
+    "subtitle": "Gunshot (Pistol)",
+    "sounds": [
+      {
+        "name": "combatgun:gun/pistol",
+        "stream": false
+      }
+    ]
+  },
+  "gun.smg": {
+    "subtitle": "Gunshot (SMG)",
+    "sounds": [
+      {
+        "name": "combatgun:gun/smg",
+        "stream": false
+      }
+    ]
+  },
+  "gun.ar": {
+    "subtitle": "Gunshot (Rifle)",
+    "sounds": [
+      {
+        "name": "combatgun:gun/ar",
+        "stream": false
+      }
+    ]
+  },
+  "gun.shotgun": {
+    "subtitle": "Gunshot (Shotgun)",
+    "sounds": [
+      {
+        "name": "combatgun:gun/shotgun",
+        "stream": false
+      }
+    ]
+  },
+  "gun.sniper": {
+    "subtitle": "Gunshot (Sniper)",
+    "sounds": [
+      {
+        "name": "combatgun:gun/sniper",
+        "stream": false
+      }
+    ]
+  },
+  "gun.silenced": {
+    "subtitle": "Suppressed shot",
+    "sounds": [
+      {
+        "name": "combatgun:gun/silenced",
+        "stream": false
+      }
+    ]
+  },
+  "gun.reload_start": {
+    "subtitle": "Magazine out",
+    "sounds": [
+      {
+        "name": "combatgun:gun/reload_start",
+        "stream": false
+      }
+    ]
+  },
+  "gun.reload_mid": {
+    "subtitle": "Magazine in",
+    "sounds": [
+      {
+        "name": "combatgun:gun/reload_mid",
+        "stream": false
+      }
+    ]
+  },
+  "gun.reload_end": {
+    "subtitle": "Weapon chambered",
+    "sounds": [
+      {
+        "name": "combatgun:gun/reload_end",
+        "stream": false
+      }
+    ]
+  },
+  "gun.reload_shell": {
+    "subtitle": "Shell loaded",
+    "sounds": [
+      {
+        "name": "combatgun:gun/reload_shell",
+        "stream": false
+      }
+    ]
+  },
+  "gun.reload_pump": {
+    "subtitle": "Shotgun racked",
+    "sounds": [
+      {
+        "name": "combatgun:gun/reload_pump",
+        "stream": false
+      }
+    ]
+  }
+}

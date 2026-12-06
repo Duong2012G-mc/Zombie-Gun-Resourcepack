@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "zombieapoc:body_charger"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "zombieapoc:body_charger"
+      }
+    ]
+  }
+}

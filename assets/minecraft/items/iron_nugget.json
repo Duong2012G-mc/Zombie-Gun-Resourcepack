@@ -1,0 +1,83 @@
+{
+  "model": {
+    "type": "minecraft:range_dispatch",
+    "property": "minecraft:custom_model_data",
+    "index": 0,
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/iron_nugget"
+    },
+    "entries": [
+      {
+        "threshold": 7001.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/att_silencer"
+        }
+      },
+      {
+        "threshold": 7002.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/att_ext_ar"
+        }
+      },
+      {
+        "threshold": 7003.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/att_ext_smg"
+        }
+      },
+      {
+        "threshold": 7004.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/att_grip"
+        }
+      },
+      {
+        "threshold": 7005.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/att_scope"
+        }
+      },
+      {
+        "threshold": 7006.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/iron_nugget"
+        }
+      },
+      {
+        "threshold": 52079.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/smg_ammo"
+        }
+      },
+      {
+        "threshold": 52080.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/iron_nugget"
+        }
+      },
+      {
+        "threshold": 61414.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/comp_lead_pellet"
+        }
+      },
+      {
+        "threshold": 61415.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/iron_nugget"
+        }
+      }
+    ]
+  }
+}

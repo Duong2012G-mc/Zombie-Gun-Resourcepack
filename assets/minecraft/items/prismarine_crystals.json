@@ -1,0 +1,27 @@
+{
+  "model": {
+    "type": "minecraft:range_dispatch",
+    "property": "minecraft:custom_model_data",
+    "index": 0,
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/prismarine_crystals"
+    },
+    "entries": [
+      {
+        "threshold": 51437.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/sniper_ammo"
+        }
+      },
+      {
+        "threshold": 51438.0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/prismarine_crystals"
+        }
+      }
+    ]
+  }
+}

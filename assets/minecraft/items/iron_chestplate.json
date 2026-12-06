@@ -1,0 +1,26 @@
+{
+  "model": {
+    "type": "minecraft:range_dispatch",
+    "property": "minecraft:custom_model_data",
+    "entries": [
+      {
+        "threshold": 7102,
+        "model": {
+          "type": "minecraft:model",
+          "model": "combatgun:item/swat_chestplate"
+        }
+      },
+      {
+        "threshold": 8102,
+        "model": {
+          "type": "minecraft:model",
+          "model": "zombieapoc:item/riot_chestplate"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/iron_chestplate"
+    }
+  }
+}

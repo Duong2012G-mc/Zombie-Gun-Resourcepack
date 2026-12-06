@@ -1,0 +1,83 @@
+{
+  "textures": {
+    "flash": "combatgun:item/cg_fx_muzzle",
+    "particle": "combatgun:item/cg_fx_muzzle"
+  },
+  "elements": [
+    {
+      "from": [
+        1,
+        1,
+        7.95
+      ],
+      "to": [
+        15,
+        15,
+        8.05
+      ],
+      "shade": false,
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#flash"
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#flash"
+        }
+      }
+    },
+    {
+      "from": [
+        1,
+        1,
+        7.95
+      ],
+      "to": [
+        15,
+        15,
+        8.05
+      ],
+      "shade": false,
+      "rotation": {
+        "origin": [
+          8,
+          8,
+          8
+        ],
+        "axis": "y",
+        "angle": 45
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#flash"
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#flash"
+        }
+      }
+    }
+  ]
+}
